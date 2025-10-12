@@ -1,5 +1,3 @@
-# MySQL-AtliQ-Hardware-Consumer-Goods-Analytics-Project
-
 ***
 
 # AtliQ Hardware Consumer Goods – Finance and Supply Chain Analytics
