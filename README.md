@@ -45,8 +45,7 @@ This project explores AtliQ Hardware’s sales database using SQL to optimize re
 - Enhanced business decisions through accurate, automated data analytics
 - Enabled more precise market, customer, and product segmentation and planning
 
-***
 
-Feel free to further personalize the README to fit your GitHub repository style or add a setup/instructions section if required.
+
 
 [1](https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/64616254/caaae266-4e92-494c-87a5-a2fcc32d15a7/Sql-Project-ppt.pptx)
